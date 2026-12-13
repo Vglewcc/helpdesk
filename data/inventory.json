@@ -1,0 +1,6 @@
+[
+  {"sku": "CF-ROB-500", "name": "Cà phê Robusta Đắk Lắk 500g", "stock": 42, "price_vnd": 135000},
+  {"sku": "CF-ARA-250", "name": "Cà phê Arabica Cầu Đất 250g", "stock": 0, "price_vnd": 120000},
+  {"sku": "DC-PHIN-01", "name": "Phin nhôm 8cm", "stock": 15, "price_vnd": 45000},
+  {"sku": "DC-MOKA-03", "name": "Moka pot 3 cup", "stock": 3, "price_vnd": 380000}
+]

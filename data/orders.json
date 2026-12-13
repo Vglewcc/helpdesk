@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": "HV1001",
+    "phone": "0900000001",
+    "status": "shipping",
+    "items": [{"sku": "CF-ROB-500", "qty": 2}],
+    "carrier": "GiaoHangMau",
+    "eta": "2026-12-15"
+  },
+  {
+    "order_id": "HV1002",
+    "phone": "0900000002",
+    "status": "processing",
+    "items": [{"sku": "DC-PHIN-01", "qty": 1}],
+    "carrier": null,
+    "eta": "2026-12-17"
+  },
+  {
+    "order_id": "HV1003",
+    "phone": "0900000003",
+    "status": "delivered",
+    "items": [{"sku": "CF-ARA-250", "qty": 1}, {"sku": "DC-MOKA-03", "qty": 1}],
+    "carrier": "GiaoHangMau",
+    "eta": "2026-12-08"
+  }
+]
