@@ -1,0 +1,34 @@
+mode: real
+
+=== Câu 1: Đơn GZ1001 của tôi tới đâu rồi? SĐT 0901234567.
+phân loại : {'intent': 'shipping_delivery', 'order_id': 'GZ1001', 'phone': '0901234567'}
+  bước 1: lookup_order({'order_id': 'GZ1001'}) -> {'found': True, 'order_id': 'GZ1001', 'status': 'shipped', 'carrier': 'GHN', 'tracking': 'GHN778899', 'eta': '2026-12-16', 'items': ['Nike Mercurial Vapor 17 Academy TF - size 42'], 'phone': '0901234567'}
+kết thúc  : answered sau 2 bước
+trả lời   : Đơn GZ1001 của anh/chị hiện có trạng thái **đã giao cho đơn vị vận chuyển (shipped)**.
+
+- Đơn vị vận chuyển: GHN
+- Mã vận đơn: GHN778899
+- Dự kiến giao: 16/12/2026
+- Sản phẩm: Nike Mercurial Vapor 17 Academy TF - size 42
+- SĐT đặt hàng: 0901234567
+
+Anh/chị có thể theo dõi thêm tiến độ qua mã vận đơn GHN778899. Nếu có vấn đề gì thêm, em xin hỗ trợ ạ.
+
+=== Câu 2: Giày Nike Mercurial Vapor 17 Academy TF size 42 còn hàng không? Đá sân cỏ nhân tạo được không?
+phân loại : {'intent': 'product_consultation', 'order_id': None, 'phone': None}
+  bước 1: check_stock({'product': 'Nike Mercurial Vapor 17 Academy TF', 'size': '42'}) -> {'found': True, 'product': 'Nike Mercurial Vapor 17 Academy TF', 'sku': 'NIKE-MV17-TF', 'size': '42', 'quantity': 5, 'in_stock': True, 'surface': 'TF (cỏ nhân tạo)', 'price': 2450000}
+kết thúc  : answered sau 2 bước
+trả lời   : Có nhé, em kiểm tra giúp anh/chị:
+
+**Nike Mercurial Vapor 17 Academy TF – Size 42**
+- Tồn kho: **5 đôi**
+- Mặt đế: **TF** – thiết kế riêng cho **sân cỏ nhân tạo** ✅
+- Giá: **2.450.000đ**
+
+Giày này hoàn toàn phù hợp để đá sân cỏ nhân tạo ạ. Anh/chị cần em hỗ trợ thêm gì không?
+
+=== Câu 3: Kiểm tra giúp tôi đơn GZ9999 đang ở đâu.
+phân loại : {'intent': 'order_management', 'order_id': 'GZ9999', 'phone': None}
+  bước 1: lookup_order({'order_id': 'GZ9999'}) -> {'found': False, 'error': 'order_not_found', 'order_id': 'GZ9999'}
+kết thúc  : answered sau 2 bước
+trả lời   : Mình không tìm thấy đơn **GZ9999** trong hệ thống. Bạn vui lòng kiểm tra lại mã đơn hàng cho đúng nhé (ví dụ: có thể sai số hoặc thiếu ký tự). Nếu cần, mình hỗ trợ tra lại khi bạn gửi mã chính xác.
