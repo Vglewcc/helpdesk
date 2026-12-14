@@ -1,6 +1,20 @@
-[
-  {"sku": "CF-ROB-500", "name": "Cà phê Robusta Đắk Lắk 500g", "stock": 42, "price_vnd": 135000},
-  {"sku": "CF-ARA-250", "name": "Cà phê Arabica Cầu Đất 250g", "stock": 0, "price_vnd": 120000},
-  {"sku": "DC-PHIN-01", "name": "Phin nhôm 8cm", "stock": 15, "price_vnd": 45000},
-  {"sku": "DC-MOKA-03", "name": "Moka pot 3 cup", "stock": 3, "price_vnd": 380000}
-]
+{
+  "Nike Mercurial Vapor 17 Academy TF": {
+    "sku": "NIKE-MV17-TF",
+    "surface": "TF (cỏ nhân tạo)",
+    "price": 2450000,
+    "stock": {"41": 3, "42": 5, "43": 0}
+  },
+  "Adidas Predator Pro": {
+    "sku": "ADI-PRED-PRO",
+    "surface": "FG",
+    "price": 3900000,
+    "stock": {"41": 0, "42": 2, "43": 4}
+  },
+  "Puma Future 8 TF": {
+    "sku": "PUMA-FUT8-TF",
+    "surface": "TF (cỏ nhân tạo)",
+    "price": 2800000,
+    "stock": {"41": 6, "42": 1, "43": 2}
+  }
+}
