@@ -58,3 +58,29 @@ def parse_intent(question: str) -> IntentResult:
         intent = Intent.unknown
     return IntentResult(intent=intent, order_id=oid.group(0) if oid else None,
                         phone=phone.group(0) if phone else None)
+
+IntentClassification = IntentResult
+
+
+def classify_intent(question: str, use_llm_fallback: bool = True) -> IntentResult:
+    """Fast-path regex; gọi LLM json_mode nếu regex chưa nhận diện được intent."""
+    parsed = parse_intent(question)
+    if parsed.intent != Intent.unknown or not use_llm_fallback:
+        return parsed
+
+    from common.llm import chat
+
+    prompt = (
+        "Phân loại câu hỏi khách hàng VGL Sports thành JSON với 3 khóa: "
+        'intent (một trong: product_consultation, order_management, shipping_delivery, '
+        'returns_refunds, warranty_support, unknown), order_id (dạng GZ#### hoặc null), '
+        "phone (SĐT Việt Nam hoặc null)."
+    )
+    try:
+        reply = chat(
+            [{"role": "system", "content": prompt}, {"role": "user", "content": question}],
+            json_mode=True,
+        )
+        return IntentResult.model_validate_json(reply["content"] or "{}")
+    except Exception:
+        return parsed
