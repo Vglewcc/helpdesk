@@ -1,3 +1,7 @@
+- **GitHub Repository:** https://github.com/Vglewcc/helpdesk
+- **Họ tên:** Võ Vương Long
+- **MSSV:** 26120496
+
 ## 1. Doanh nghiệp
 
 **VGL Sports** là cửa hàng bán lẻ chuyên đồ bóng đá: giày, quần áo thi đấu,
