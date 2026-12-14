@@ -1,26 +1,26 @@
-[
-  {
-    "order_id": "HV1001",
-    "phone": "0900000001",
-    "status": "shipping",
-    "items": [{"sku": "CF-ROB-500", "qty": 2}],
-    "carrier": "GiaoHangMau",
-    "eta": "2026-12-15"
+{
+  "GZ1001": {
+    "status": "shipped",
+    "carrier": "GHN",
+    "tracking": "GHN778899",
+    "eta": "2026-12-16",
+    "items": ["Nike Mercurial Vapor 17 Academy TF - size 42"],
+    "phone": "0901234567"
   },
-  {
-    "order_id": "HV1002",
-    "phone": "0900000002",
+  "GZ1002": {
     "status": "processing",
-    "items": [{"sku": "DC-PHIN-01", "qty": 1}],
     "carrier": null,
-    "eta": "2026-12-17"
+    "tracking": null,
+    "eta": "2026-12-18",
+    "items": ["Adidas Predator Pro - size 41"],
+    "phone": "0912345678"
   },
-  {
-    "order_id": "HV1003",
-    "phone": "0900000003",
+  "GZ1003": {
     "status": "delivered",
-    "items": [{"sku": "CF-ARA-250", "qty": 1}, {"sku": "DC-MOKA-03", "qty": 1}],
-    "carrier": "GiaoHangMau",
-    "eta": "2026-12-08"
+    "carrier": "GHTK",
+    "tracking": "GHTK445566",
+    "eta": "2026-12-10",
+    "items": ["Bộ áo đấu Real Madrid - size L"],
+    "phone": "0987654321"
   }
-]
+}
