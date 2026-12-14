@@ -4,7 +4,6 @@ import pytest
 from helpdesk.agent import LoopDetector, StepBudget
 
 
-@pytest.mark.skip(reason="TODO: bỏ skip sau khi làm xong StepBudget")
 def test_budget_runs_out():
     b = StepBudget(2)
     assert b.consume() and b.consume()
